@@ -1,2 +1,2 @@
 
-I mog German
+I mog all dogs
